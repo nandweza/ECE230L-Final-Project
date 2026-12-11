@@ -1,0 +1,13 @@
+module full_adder(
+    input  a,
+    input  b,
+    input  cin,
+    output sum,
+    output cout
+);
+    wire a_xor_b;
+
+    assign a_xor_b = a ^ b;
+    assign sum     = a_xor_b ^ cin;
+    assign cout    = (a & b) | (cin & a_xor_b);
+endmodule
