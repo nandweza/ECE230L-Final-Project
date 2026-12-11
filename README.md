@@ -1,6 +1,6 @@
 # Group number 10
 
-# Group memebr names: Razma and Allan
+# Group member names: Razma and Allan
 
 # Summry:
 
